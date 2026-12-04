@@ -144,3 +144,4 @@ Risky things start off. Defaults:
 <sub>Art by Ken Kai. Not affiliated with Marvel, Disney or Valve. [Takedown request](https://github.com/EricTechPro/jarvis/issues)</sub>
 
 <p align="center"><sub>Made by Eric Tech</sub></p>
+Forked by Yashraj Jethwani, 2026-12-04: updated README
